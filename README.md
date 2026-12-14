@@ -2,9 +2,9 @@
 
 DevOps and IT professional with **10 years of overall experience**, including **3 years of DevOps experience** associated with **Accenture**.
 
-I bring experience across DevOps practices, IT operations, support, automation, and team coordination, backed by hands-on work with cloud and DevOps tools. I am focused on individual-contributor opportunities in **DevOps, AWS/Cloud Engineering, Platform Engineering, and Infrastructure Engineering**.
+I bring experience across DevOps practices, IT operations, automation, and team coordination, supported by hands-on work with cloud and DevOps tools. I am focused on individual-contributor opportunities in **DevOps, AWS/Cloud Engineering, Platform Engineering, and Infrastructure Engineering**.
 
-This repository is the central place for my professional resume and selected technical work.
+This repository is the central place for my professional profile and selected technical projects.
 
 ## Career focus
 
@@ -14,36 +14,58 @@ This repository is the central place for my professional resume and selected tec
 - Platform Engineer
 - Infrastructure Engineer
 
-## Technical areas
+## Technical skills and tools
 
-- **Cloud:** Amazon Web Services (AWS)
-- **CI/CD:** Jenkins, GitHub Actions
-- **Containers:** Docker
-- **Orchestration:** Kubernetes
-- **Infrastructure as Code:** Terraform, AWS CloudFormation
-- **Configuration management:** Ansible
-- **Automation & scripting:** Linux, Shell, Python
-- **Code quality:** SonarQube
-
-## Selected hands-on repositories
-
-| Area | Repository |
+| Area | Technologies |
 |---|---|
-| Terraform / Infrastructure as Code | [terraform-zero-to-hero](https://github.com/RepoforKumar/terraform-zero-to-hero) |
-| AWS architecture | [three-tier-architecture-demo](https://github.com/RepoforKumar/three-tier-architecture-demo) |
-| Docker / containers | [Docker-Stack-VotingApp](https://github.com/RepoforKumar/Docker-Stack-VotingApp) |
-| Docker / Python | [Python-Docker-Demo](https://github.com/RepoforKumar/Python-Docker-Demo) |
-| Jenkins / CI/CD | [Jenkins-Python-Pipeline-demo](https://github.com/RepoforKumar/Jenkins-Python-Pipeline-demo) |
-| GitHub Actions / CI | [GithubActionsDemo](https://github.com/RepoforKumar/GithubActionsDemo) |
-| AWS CloudFormation | [Cloud-Formation-Templates](https://github.com/RepoforKumar/Cloud-Formation-Templates) |
-| Ansible | [ansible-examples](https://github.com/RepoforKumar/ansible-examples) |
-| Kubernetes practice | [kube-main](https://github.com/RepoforKumar/kube-main) |
+| Cloud | Amazon Web Services (AWS) |
+| CI/CD | Jenkins, GitHub Actions |
+| Containers | Docker, Docker Compose |
+| Orchestration | Kubernetes, Helm |
+| Infrastructure as Code | Terraform, AWS CloudFormation |
+| Configuration management | Ansible |
+| Automation and scripting | Linux, Shell, Python |
+| Quality and validation | SonarQube, pytest, Flake8, ansible-lint, Kubeconform, Checkov |
 
-I am continually refining these repositories with clear documentation, setup instructions, architecture or workflow details, and safe example configuration.
+## Featured hands-on projects
+
+| Project area | Repository | Work demonstrated |
+|---|---|---|
+| Infrastructure as Code | [Terraform Zero to Hero](https://github.com/RepoforKumar/terraform-zero-to-hero) | Project-based Terraform examples for EC2, VPC with Application Load Balancer, and reusable modules. GitHub Actions runs formatting, initialization, validation, and Checkov scanning (soft-fail). |
+| Configuration management | [Ansible Examples](https://github.com/RepoforKumar/ansible-examples) | Linux server baseline using an Nginx role, templates, handlers, and Ansible variables. CI runs syntax validation and ansible-lint. |
+| Kubernetes | [Kubernetes Practice](https://github.com/RepoforKumar/kube-main) | Kubernetes workload configuration, health probes, resource controls, autoscaling, Helm, and manifest validation. CI validates manifests and lints the Helm chart. |
+| CI/CD | [Jenkins Python Pipeline](https://github.com/RepoforKumar/Jenkins-Python-Pipeline-demo) | Jenkins pipeline with linting, automated tests, coverage reporting, JUnit publishing, and artifact archiving. |
+| AWS architecture | [Three-Tier Architecture Demo](https://github.com/RepoforKumar/three-tier-architecture-demo) | AWS-oriented application architecture practice. |
+| Containers | [Docker Stack VotingApp](https://github.com/RepoforKumar/Docker-Stack-VotingApp) | Multi-service container application demonstrating Docker Compose, Swarm, and Kubernetes deployment examples. |
+| Docker and Python | [Python Docker Demo](https://github.com/RepoforKumar/Python-Docker-Demo) | Python application containerization. |
+| GitHub Actions | [GitHub Actions Demo](https://github.com/RepoforKumar/GithubActionsDemo) | CI workflow practice using GitHub Actions. |
+| AWS CloudFormation | [CloudFormation Templates](https://github.com/RepoforKumar/Cloud-Formation-Templates) | Infrastructure provisioning examples using AWS CloudFormation. |
+
+## CI validation
+
+The following repositories have successful GitHub Actions runs for their current portfolio workflows:
+
+- [Terraform CI](https://github.com/RepoforKumar/terraform-zero-to-hero/actions) — Terraform formatting, initialization, validation, and Checkov scan. Checkov is configured in soft-fail mode, so a successful workflow does not by itself mean there are no findings.
+- [Ansible CI](https://github.com/RepoforKumar/ansible-examples/actions) — playbook syntax check and Ansible lint.
+- [Kubernetes CI](https://github.com/RepoforKumar/kube-main/actions) — Kubernetes manifest validation and Helm chart linting.
+
+The Jenkins Python pipeline has also been run successfully in the Jenkins environment, including lint, test, and report-archiving stages.
+
+These checks validate configuration and pipeline behavior; they do not imply that every example has been deployed to a production environment.
+
+## Engineering approach
+
+- Prefer repeatable automation and infrastructure defined as code.
+- Include validation in CI workflows where practical.
+- Use example values and avoid committing credentials or local state.
+- Document setup, assumptions, limitations, and cleanup considerations.
+- Treat learning projects as demonstrations, not production-ready reference architectures.
+
+Some repositories are based on or forked from upstream examples and retain attribution in their respective documentation.
 
 ## Resume
 
-My downloadable resume will be added here once the final PDF is ready:
+The final resume PDF will be added here after the portfolio projects are complete.
 
 - **[Download resume (PDF)](./resume.pdf)** — coming soon.
 
