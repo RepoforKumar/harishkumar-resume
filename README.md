@@ -1,6 +1,8 @@
 # Harish Kumar | DevOps & Cloud Engineering Portfolio
 
-IT professional with **10 years of experience**, currently working as a **Support Team Lead at Accenture** on an RPA project. I am building practical, hands-on skills for a transition into an individual-contributor role in **DevOps, AWS/Cloud Engineering, Platform Engineering, or Infrastructure Engineering**.
+DevOps and IT professional with **10 years of overall experience**, including **3 years of DevOps experience** and **3 earlier years as a Support & Operations Team Lead**. Currently associated with **Accenture**.
+
+I bring experience across DevOps practices, IT operations, support, automation, and team coordination, backed by hands-on work with cloud and DevOps tools. I am focused on individual-contributor opportunities in **DevOps, AWS/Cloud Engineering, Platform Engineering, and Infrastructure Engineering**.
 
 This repository is the central place for my professional resume and selected technical work.
 
@@ -14,8 +16,6 @@ This repository is the central place for my professional resume and selected tec
 
 ## Technical areas
 
-I am developing and practising across the following areas through labs and projects:
-
 - **Cloud:** Amazon Web Services (AWS)
 - **CI/CD:** Jenkins, GitHub Actions
 - **Containers:** Docker
@@ -23,9 +23,7 @@ I am developing and practising across the following areas through labs and proje
 - **Infrastructure as Code:** Terraform, AWS CloudFormation
 - **Configuration management:** Ansible
 - **Automation & scripting:** Linux, Shell, Python
-- **Observability / quality:** SonarQube
-
-> This list reflects technologies I am learning and using in hands-on practice; it should not be read as a claim of equal production-level experience across every tool.
+- **Code quality:** SonarQube
 
 ## Selected hands-on repositories
 
@@ -41,7 +39,7 @@ I am developing and practising across the following areas through labs and proje
 | Ansible | [ansible-examples](https://github.com/RepoforKumar/ansible-examples) |
 | Kubernetes practice | [kube-main](https://github.com/RepoforKumar/kube-main) |
 
-I am reviewing and improving these repositories so that each has a clear README, setup instructions, architecture or workflow details, and safe example configuration.
+I am continually refining these repositories with clear documentation, setup instructions, architecture or workflow details, and safe example configuration.
 
 ## Resume
 
@@ -56,4 +54,4 @@ My downloadable resume will be added here once the final PDF is ready:
 
 ---
 
-*Thanks for visiting my portfolio. I welcome opportunities to discuss DevOps, cloud infrastructure, automation, and platform engineering.*
+*Open to discussing DevOps, cloud infrastructure, automation, and platform engineering opportunities.*
