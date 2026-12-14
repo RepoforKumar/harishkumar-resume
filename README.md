@@ -1,6 +1,6 @@
 # Harish Kumar | DevOps & Cloud Engineering Portfolio
 
-DevOps and IT professional with **10 years of overall experience**, including **3 years of DevOps experience** and **3 earlier years as a Support & Operations Team Lead**. Currently associated with **Accenture**.
+DevOps and IT professional with **10 years of overall experience**, including **3 years of DevOps experience** associated with **Accenture**.
 
 I bring experience across DevOps practices, IT operations, support, automation, and team coordination, backed by hands-on work with cloud and DevOps tools. I am focused on individual-contributor opportunities in **DevOps, AWS/Cloud Engineering, Platform Engineering, and Infrastructure Engineering**.
 
