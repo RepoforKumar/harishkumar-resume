@@ -39,7 +39,7 @@ This repository is the central place for my professional profile and selected te
 | CI/CD | [Jenkins Python Pipeline](https://github.com/RepoforKumar/Jenkins-Python-Pipeline-demo) | Jenkins pipeline with linting, automated tests, coverage reporting, JUnit publishing, and artifact archiving. |
 | Containers | [Docker Stack VotingApp](https://github.com/RepoforKumar/Docker-Stack-VotingApp) | Multi-service container application demonstrating Docker Compose, Swarm, and Kubernetes deployment examples. |
 | Docker and Python | [Python Docker Demo](https://github.com/RepoforKumar/Python-Docker-Demo) | Python application containerization. |
-| GitHub Actions | [GitHub Actions Demo](https://github.com/RepoforKumar/GithubActionsDemo) | CI workflow practice using GitHub Actions. |
+| GitHub Actions | [GitHub Actions Demo](https://github.com/RepoforKumar/GithubActionsDemo) | Hands-on GitHub Actions workflow with Bash syntax checks, ShellCheck linting, script execution, and artifact upload. |
 | AWS CloudFormation | [CloudFormation Templates](https://github.com/RepoforKumar/Cloud-Formation-Templates) | Navigable AWS CloudFormation reference collection covering compute, networking, containers, storage, databases, messaging, serverless and StackSets. The fork retains AWS/upstream attribution; a focused cfn-lint workflow validates four representative templates. |
 
 ## CI validation
@@ -51,6 +51,7 @@ The following repositories have successful GitHub Actions runs for their current
 - [Kubernetes CI](https://github.com/RepoforKumar/kube-main/actions) — Kubernetes manifest validation and Helm chart linting.
 - [Three-Tier / EKS Demo CI](https://github.com/RepoforKumar/three-tier-architecture-demo/actions) — Docker Compose configuration validation and Helm lint/template rendering for the general Kubernetes and EKS charts.
 - [CloudFormation CI](https://github.com/RepoforKumar/Cloud-Formation-Templates/actions) — cfn-lint checks for four representative S3, SQS, API Gateway/Lambda, and ECS templates.
+- [GitHub Actions Demo CI](https://github.com/RepoforKumar/GithubActionsDemo/actions) — Bash syntax validation, ShellCheck, script execution, and artifact upload.
 
 The Jenkins Python pipeline has also been run successfully in the Jenkins environment, including lint, test, and report-archiving stages.
 
