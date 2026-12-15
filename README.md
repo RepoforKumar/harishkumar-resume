@@ -35,8 +35,8 @@ This repository is the central place for my professional profile and selected te
 | Infrastructure as Code | [Terraform Zero to Hero](https://github.com/RepoforKumar/terraform-zero-to-hero) | Project-based Terraform examples for EC2, VPC with Application Load Balancer, and reusable modules. GitHub Actions runs formatting, initialization, validation, and Checkov scanning (soft-fail). |
 | Configuration management | [Ansible Examples](https://github.com/RepoforKumar/ansible-examples) | Linux server baseline using an Nginx role, templates, handlers, and Ansible variables. CI runs syntax validation and ansible-lint. |
 | Kubernetes | [Kubernetes Practice](https://github.com/RepoforKumar/kube-main) | Kubernetes workload configuration, health probes, resource controls, autoscaling, Helm, and manifest validation. CI validates manifests and lints the Helm chart. |
+| AWS / Kubernetes architecture | [Three-Tier Architecture Demo](https://github.com/RepoforKumar/three-tier-architecture-demo) | Stan's Robot Shop microservices demo with Docker Compose, Kubernetes/Helm, and an AWS EKS walkthrough covering OIDC/IRSA, AWS Load Balancer Controller, ALB Ingress, and EBS CSI-backed Redis storage. CI validates Compose configuration and lints/renders both Helm charts; it does not deploy to AWS. |
 | CI/CD | [Jenkins Python Pipeline](https://github.com/RepoforKumar/Jenkins-Python-Pipeline-demo) | Jenkins pipeline with linting, automated tests, coverage reporting, JUnit publishing, and artifact archiving. |
-| AWS architecture | [Three-Tier Architecture Demo](https://github.com/RepoforKumar/three-tier-architecture-demo) | AWS-oriented application architecture practice. |
 | Containers | [Docker Stack VotingApp](https://github.com/RepoforKumar/Docker-Stack-VotingApp) | Multi-service container application demonstrating Docker Compose, Swarm, and Kubernetes deployment examples. |
 | Docker and Python | [Python Docker Demo](https://github.com/RepoforKumar/Python-Docker-Demo) | Python application containerization. |
 | GitHub Actions | [GitHub Actions Demo](https://github.com/RepoforKumar/GithubActionsDemo) | CI workflow practice using GitHub Actions. |
@@ -49,6 +49,7 @@ The following repositories have successful GitHub Actions runs for their current
 - [Terraform CI](https://github.com/RepoforKumar/terraform-zero-to-hero/actions) — Terraform formatting, initialization, validation, and Checkov scan. Checkov is configured in soft-fail mode, so a successful workflow does not by itself mean there are no findings.
 - [Ansible CI](https://github.com/RepoforKumar/ansible-examples/actions) — playbook syntax check and Ansible lint.
 - [Kubernetes CI](https://github.com/RepoforKumar/kube-main/actions) — Kubernetes manifest validation and Helm chart linting.
+- [Three-Tier / EKS Demo CI](https://github.com/RepoforKumar/three-tier-architecture-demo/actions) — Docker Compose configuration validation and Helm lint/template rendering for the general Kubernetes and EKS charts.
 
 The Jenkins Python pipeline has also been run successfully in the Jenkins environment, including lint, test, and report-archiving stages.
 
