@@ -40,7 +40,7 @@ This repository is the central place for my professional profile and selected te
 | Containers | [Docker Stack VotingApp](https://github.com/RepoforKumar/Docker-Stack-VotingApp) | Multi-service container application demonstrating Docker Compose, Swarm, and Kubernetes deployment examples. |
 | Docker and Python | [Python Docker Demo](https://github.com/RepoforKumar/Python-Docker-Demo) | Python application containerization. |
 | GitHub Actions | [GitHub Actions Demo](https://github.com/RepoforKumar/GithubActionsDemo) | CI workflow practice using GitHub Actions. |
-| AWS CloudFormation | [CloudFormation Templates](https://github.com/RepoforKumar/Cloud-Formation-Templates) | Infrastructure provisioning examples using AWS CloudFormation. |
+| AWS CloudFormation | [CloudFormation Templates](https://github.com/RepoforKumar/Cloud-Formation-Templates) | Navigable AWS CloudFormation reference collection covering compute, networking, containers, storage, databases, messaging, serverless and StackSets. The fork retains AWS/upstream attribution; a focused cfn-lint workflow validates four representative templates. |
 
 ## CI validation
 
@@ -50,6 +50,7 @@ The following repositories have successful GitHub Actions runs for their current
 - [Ansible CI](https://github.com/RepoforKumar/ansible-examples/actions) — playbook syntax check and Ansible lint.
 - [Kubernetes CI](https://github.com/RepoforKumar/kube-main/actions) — Kubernetes manifest validation and Helm chart linting.
 - [Three-Tier / EKS Demo CI](https://github.com/RepoforKumar/three-tier-architecture-demo/actions) — Docker Compose configuration validation and Helm lint/template rendering for the general Kubernetes and EKS charts.
+- [CloudFormation CI](https://github.com/RepoforKumar/Cloud-Formation-Templates/actions) — cfn-lint checks for four representative S3, SQS, API Gateway/Lambda, and ECS templates.
 
 The Jenkins Python pipeline has also been run successfully in the Jenkins environment, including lint, test, and report-archiving stages.
 
