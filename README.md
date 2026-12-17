@@ -31,6 +31,7 @@ This repository is the central place for my professional profile and selected te
 
 | Project area | Repository | Work demonstrated |
 |---|---|---|
+| AWS security and Infrastructure as Code | [AWS WAF + ALB with Terraform](https://github.com/RepoforKumar/aws-waf-alb-terraform) | Terraform-managed VPC, EC2 Apache targets, Application Load Balancer, regional AWS WAF Web ACL with AWS Managed Rule Groups, and CloudWatch logging. Includes validation evidence for SQL injection blocking and representative detections observed in COUNT mode, with limitations documented. |
 | AI-assisted operations | [AI Self-Healing Docker Monitor](https://github.com/RepoforKumar/ai-self-healing-docker-monitor) | n8n-based incident monitoring workflow with PostgreSQL incident tracking, Confluence runbook lookup, Ollama-assisted diagnosis, and policy-gated recovery design. The workflow is exported inactive; the authorized restart path remains experimental and is not claimed as end-to-end verified. |
 | Infrastructure as Code | [Terraform Zero to Hero](https://github.com/RepoforKumar/terraform-zero-to-hero) | Project-based Terraform examples for EC2, VPC with Application Load Balancer, and reusable modules. GitHub Actions runs formatting, initialization, validation, and Checkov scanning (soft-fail). |
 | Configuration management | [Ansible Examples](https://github.com/RepoforKumar/ansible-examples) | Linux server baseline using an Nginx role, templates, handlers, and Ansible variables. CI runs syntax validation and ansible-lint. |
