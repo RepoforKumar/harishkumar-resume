@@ -18,10 +18,10 @@ This repository is the central place for my professional profile and selected te
 
 | Area | Technologies |
 |---|---|
-| Cloud | Amazon Web Services (AWS) |
-| CI/CD | Jenkins, GitHub Actions |
+| Cloud | Amazon Web Services (AWS), Amazon EKS, Amazon ECR |
+| CI/CD | Jenkins, Jenkins Shared Libraries, GitHub Actions |
 | Containers | Docker, Docker Compose |
-| Orchestration | Kubernetes, Helm |
+| Orchestration and GitOps | Kubernetes, Argo CD, Helm |
 | Infrastructure as Code | Terraform, AWS CloudFormation |
 | Configuration management | Ansible |
 | Automation and scripting | Linux, Shell, Python |
@@ -31,6 +31,9 @@ This repository is the central place for my professional profile and selected te
 
 | Project area | Repository | Work demonstrated |
 |---|---|---|
+| End-to-end CI/CD and GitOps | [Spring PetClinic — Jenkins, ECR, Argo CD and EKS](https://github.com/RepoforKumar/spring-petclinic-devops) | Built a Jenkins Declarative Pipeline using a reusable Shared Library to build and test a Java application, create a Docker image, push a build-number-tagged image to Amazon ECR, and update a separate GitOps repository. Argo CD automatically synchronized the change to an Amazon EKS workload. Validated a successful deployment with two Ready pods and the application accessible through a Kubernetes Service. |
+| Jenkins pipeline engineering | [Jenkins Shared Library](https://github.com/RepoforKumar/jenkins-shared-library) | Created reusable Groovy pipeline steps for Maven build/test, Docker image creation, Amazon ECR authentication and publishing, GitOps checkout, image-tag updates, and secure Git push using Jenkins credentials. |
+| Kubernetes GitOps | [Spring PetClinic GitOps](https://github.com/RepoforKumar/spring-petclinic-gitops) | Managed Kubernetes Deployment and ClusterIP Service manifests in Git, with an Argo CD Application configured for automated sync, pruning and self-healing on Amazon EKS. |
 | AWS security and Infrastructure as Code | [AWS WAF + ALB with Terraform](https://github.com/RepoforKumar/aws-waf-alb-terraform) | Terraform-managed VPC, EC2 Apache targets, Application Load Balancer, regional AWS WAF Web ACL with AWS Managed Rule Groups, and CloudWatch logging. Includes validation evidence for SQL injection blocking and representative detections observed in COUNT mode, with limitations documented. |
 | AI-assisted operations | [AI Self-Healing Docker Monitor](https://github.com/RepoforKumar/ai-self-healing-docker-monitor) | n8n-based incident monitoring workflow with PostgreSQL incident tracking, Confluence runbook lookup, Ollama-assisted diagnosis, and policy-gated recovery design. The workflow is exported inactive; the authorized restart path remains experimental and is not claimed as end-to-end verified. |
 | Infrastructure as Code | [Terraform Zero to Hero](https://github.com/RepoforKumar/terraform-zero-to-hero) | Project-based Terraform examples for EC2, VPC with Application Load Balancer, and reusable modules. GitHub Actions runs formatting, initialization, validation, and Checkov scanning (soft-fail). |
